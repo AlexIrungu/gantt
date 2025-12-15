@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/gantt/static/css/main.ebfe3ae3.css",
-    "main.js": "/gantt/static/js/main.316b3276.js",
+    "main.css": "/gantt/static/css/main.8f021bd6.css",
+    "main.js": "/gantt/static/js/main.153fc2b4.js",
     "static/js/453.0abcdd7d.chunk.js": "/gantt/static/js/453.0abcdd7d.chunk.js",
     "index.html": "/gantt/index.html",
-    "main.ebfe3ae3.css.map": "/gantt/static/css/main.ebfe3ae3.css.map",
-    "main.316b3276.js.map": "/gantt/static/js/main.316b3276.js.map",
+    "main.8f021bd6.css.map": "/gantt/static/css/main.8f021bd6.css.map",
+    "main.153fc2b4.js.map": "/gantt/static/js/main.153fc2b4.js.map",
     "453.0abcdd7d.chunk.js.map": "/gantt/static/js/453.0abcdd7d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ebfe3ae3.css",
-    "static/js/main.316b3276.js"
+    "static/css/main.8f021bd6.css",
+    "static/js/main.153fc2b4.js"
   ]
 }
